@@ -54,4 +54,4 @@ if kirim:
     st.progress(float(peluang))
 
 st.subheader("Fitur paling berpengaruh")
-st.bar_chart(data["penting"])
+st.bar_chart(data["penting"], horizontal=True)
